@@ -50,6 +50,7 @@
           const isDark =
             sections[i].classList.contains('hero') ||
             sections[i].classList.contains('band--dark') ||
+            sections[i].classList.contains('stats-strip') ||
             sections[i].classList.contains('cta-band') ||
             sections[i].classList.contains('page-hero--dark');
           onLight = !isDark;
@@ -278,5 +279,50 @@
     });
 
     applyLanguage(detectInitialLanguage());
+  }
+
+  // Experience Stats Count-Up (once on viewport entry, respects reduced motion)
+  const statsStrip = document.querySelector('.stats-strip');
+  const statValues = document.querySelectorAll('.stats-strip__value[data-count-target]');
+  const prefersReducedMotion =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (statsStrip && statValues.length && !prefersReducedMotion && typeof IntersectionObserver === 'function') {
+    const durationMs = 800;
+
+    function animateStats() {
+      const startTime = performance.now();
+
+      function step(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / durationMs, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+
+        statValues.forEach(function (el) {
+          const target = Number(el.getAttribute('data-count-target')) || 0;
+          const suffix = el.getAttribute('data-count-suffix') || '';
+          const current = Math.round(eased * target);
+          el.textContent = progress >= 1 ? String(target) + suffix : String(current);
+        });
+
+        if (progress < 1) {
+          window.requestAnimationFrame(step);
+        }
+      }
+
+      window.requestAnimationFrame(step);
+    }
+
+    const statsObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          statsObserver.disconnect();
+          animateStats();
+        }
+      });
+    }, { threshold: 0.35 });
+
+    statsObserver.observe(statsStrip);
   }
 })();

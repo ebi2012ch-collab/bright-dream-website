@@ -25,7 +25,7 @@
           <a class="nav-links__item" href="index.html" data-i18n="nav.home">Home</a>
           <a class="nav-links__item" href="about.html" data-i18n="nav.about">About Us</a>
           <a class="nav-links__item" href="index.html#services" data-i18n="nav.services">Services</a>
-          <a class="nav-links__item" href="approach.html" data-i18n="nav.approach">Our Approach</a>
+          <a class="nav-links__item" href="index.html#approach" data-i18n="nav.approach">Our Approach</a>
           <a class="nav-links__item" href="insights.html" data-i18n="nav.insights">Insights</a>
           <a class="nav-links__item" href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a>
           <div class="lang-switcher lang-switcher--drawer" role="group" aria-label="Language selection" data-i18n-attr="aria-label:lang.groupLabel">
@@ -63,23 +63,31 @@
         <div>
           <span class="eyebrow">Direct Details</span>
           <h2 class="section-heading">Contact Information.</h2>
-          <div class="contact__card" style="margin-top: 24px;">
+          <div class="contact__card contact__card--offset">
             <dl>
               <div class="contact__row">
-                <dt class="contact__label">Managing Director / HR Consultant:</dt>
+                <dt class="contact__label" data-i18n="contact.roleLabel">Managing Director / HR Consultant:</dt>
                 <dd class="contact__value">Yohannis Tamiru Yadeta</dd>
               </div>
               <div class="contact__row">
-                <dt class="contact__label">Phone:</dt>
+                <dt class="contact__label" data-i18n="contact.phoneLabel">Phone:</dt>
                 <dd class="contact__value"><a class="contact__link" href="tel:+971504529862">+971 50 452 9862</a></dd>
               </div>
               <div class="contact__row">
-                <dt class="contact__label">Email:</dt>
+                <dt class="contact__label" data-i18n="contact.managerLabel">Manager:</dt>
+                <dd class="contact__value">Noah Fechasa Kebede</dd>
+              </div>
+              <div class="contact__row">
+                <dt class="contact__label" data-i18n="contact.phoneLabel">Phone:</dt>
+                <dd class="contact__value"><a class="contact__link" href="tel:+971567627263">+971 56 762 7263</a></dd>
+              </div>
+              <div class="contact__row">
+                <dt class="contact__label" data-i18n="contact.emailLabel">Email:</dt>
                 <dd class="contact__value"><a class="contact__link" href="mailto:Joonadhugaa@gmail.com">Joonadhugaa@gmail.com</a></dd>
               </div>
               <div class="contact__row">
-                <dt class="contact__label">Location:</dt>
-                <dd class="contact__value">Sharjah, UAE (Exact official address pending verification; previously listed as Publish City | Sharjah - UAE)</dd>
+                <dt class="contact__label" data-i18n="contact.locationLabel">Location:</dt>
+                <dd class="contact__value">Sharjah, UAE</dd>
               </div>
             </dl>
           </div>
@@ -87,13 +95,13 @@
 
         <div class="editorial-card">
           <span class="eyebrow">Consultation Request</span>
-          <h2 class="pillar-card__title" style="margin-bottom: 24px;">Send an Inquiry</h2>
+          <h2 class="pillar-card__title inquiry-form__title">Send an Inquiry</h2>
           <form class="inquiry-form" id="inquiry-form" action="https://formsubmit.co/Joonadhugaa@gmail.com" method="POST" novalidate>
             <input type="hidden" name="_subject" value="New Bright Dream Consultancy Consultation Request">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_replyto" id="replyto" value="">
-            <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+            <input class="honeypot-field" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
             <div class="form-field">
               <label class="form-label" for="name">Name *</label>
               <input class="form-input" id="name" name="name" type="text" autocomplete="name" required>
@@ -120,6 +128,7 @@
                 <option value="Workforce Solutions">Workforce Solutions</option>
                 <option value="Corporate Advisory">Corporate Advisory</option>
                 <option value="Business Support Services">Business Support Services</option>
+                <option value="Immigration Consultants" data-i18n="services.5.title">Immigration Consultants</option>
                 <option value="General Consultation">General Consultation</option>
               </select>
               <span class="form-error" id="service-error" aria-live="polite"></span>
@@ -151,7 +160,7 @@
           <ul class="footer-links">
             <li><a href="index.html" data-i18n="nav.home">Home</a></li>
             <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
-            <li><a href="approach.html" data-i18n="nav.approach">Our Approach</a></li>
+            <li><a href="index.html#approach" data-i18n="nav.approach">Our Approach</a></li>
             <li><a href="insights.html" data-i18n="nav.insights">Insights</a></li>
             <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
           </ul>
@@ -162,7 +171,8 @@
             <li><a href="services/hr-consulting.html">HR Consulting &amp; Recruitment</a></li>
             <li><a href="services/workforce-solutions.html">Workforce Solutions</a></li>
             <li><a href="services/corporate-advisory.html">Corporate Advisory</a></li>
-            <li><a href="services/business-support.html">Business Support Services</a></li>
+            <li><a href="services/business-support.html" data-i18n="services.4.title">Business Support Services</a></li>
+            <li><a href="index.html#services" data-i18n="services.5.title">Immigration Consultants</a></li>
           </ul>
         </div>
         <div>
@@ -170,13 +180,15 @@
           <ul class="footer-links">
             <li>Yohannis Tamiru Yadeta</li>
             <li><a href="tel:+971504529862">+971 50 452 9862</a></li>
+            <li>Noah Fechasa Kebede</li>
+            <li><a href="tel:+971567627263">+971 56 762 7263</a></li>
             <li><a href="mailto:Joonadhugaa@gmail.com">Joonadhugaa@gmail.com</a></li>
-            <li>Sharjah, UAE (Official street/zone address pending verification)</li>
+            <li>Sharjah, UAE</li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Bright Dream Consultancy. Licensing statement pending final client verification (previously listed: SPC Free Zone Authority).</p>
+        <p>&copy; 2026 Bright Dream Consultancy. All rights reserved.</p>
         <div class="footer-legal">
           <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
           <a href="terms.html" data-i18n="footer.terms">Terms and Conditions</a>

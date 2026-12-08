@@ -50,7 +50,6 @@
   </header>
 
   <main id="main">
-    <!-- Section 01: Homepage Hero -->
     <section class="hero" id="top">
       <div class="hero__container">
         <div class="hero__content">
@@ -76,7 +75,6 @@
       </div>
     </section>
 
-    <!-- Section 02: Company Introduction -->
     <section class="band band--white" id="introduction" aria-labelledby="intro-title">
       <div class="container editorial-split">
         <div>
@@ -92,7 +90,25 @@
       </div>
     </section>
 
-    <!-- Section 03: Core Expertise -->
+    <section class="stats-strip" aria-label="Company experience overview" data-i18n-attr="aria-label:experience.aria">
+      <div class="container">
+        <dl class="stats-strip__grid">
+          <div class="stats-strip__item">
+            <dt class="stats-strip__label" data-i18n="experience.1.label">Years of experience in Ethiopia</dt>
+            <dd class="stats-strip__value" data-count-target="6" data-count-suffix="">6</dd>
+          </div>
+          <div class="stats-strip__item">
+            <dt class="stats-strip__label" data-i18n="experience.2.label">Years of experience in Dubai</dt>
+            <dd class="stats-strip__value" data-count-target="2" data-count-suffix="">2</dd>
+          </div>
+          <div class="stats-strip__item">
+            <dt class="stats-strip__label" data-i18n="experience.3.label">Years of total experience</dt>
+            <dd class="stats-strip__value" data-count-target="8" data-count-suffix="+">8+</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
     <section class="band band--dark" id="services" aria-labelledby="services-title">
       <div class="container">
         <div class="band__header">
@@ -169,11 +185,21 @@
               </div>
             </div>
           </li>
+          <li class="service-card service-card--wide">
+            <div class="service-card__frame service-card__frame--wide">
+              <div class="service-card__wide-head">
+                <span class="service-card__num">05</span>
+                <h3 class="service-card__title" data-i18n="services.5.title">Immigration Consultants</h3>
+              </div>
+              <div class="service-card__bottom service-card__bottom--wide">
+                <p class="service-card__desc" data-i18n="services.5.desc">Providing professional guidance and support to individuals and businesses on immigration requirements and documentation.</p>
+              </div>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
 
-    <!-- Section 04: Why Choose Bright Dream? -->
     <section class="band band--off-white" id="why-us" aria-labelledby="why-title">
       <div class="container">
         <span class="eyebrow" data-i18n="why.eyebrow">03 / Why Bright Dream</span>
@@ -207,7 +233,6 @@
       </div>
     </section>
 
-    <!-- Section 05: Our Approach -->
     <section class="band band--white" id="approach" aria-labelledby="approach-title">
       <div class="container">
         <span class="eyebrow" data-i18n="approach.eyebrow">04 / Our Approach</span>
@@ -242,23 +267,61 @@
       </div>
     </section>
 
-    <!-- Section 06: Leadership -->
     <section class="band band--off-white" id="leadership" aria-labelledby="leadership-title">
       <div class="container">
         <span class="eyebrow" data-i18n="leadership.eyebrow">05 / Leadership</span>
         <h2 id="leadership-title" class="section-heading" data-i18n="leadership.title">Experienced Guidance, Direct Accountability.</h2>
         <div class="leadership-grid">
-          <img class="leadership-portrait" src="assets/leadership.png" alt="Yohannis Tamiru Yadeta, Managing Director and HR Consultant" data-i18n-attr="alt:leadership.portraitAlt">
-          <div class="editorial-card">
-            <span class="eyebrow" data-i18n="leadership.role">Managing Director / HR Consultant</span>
-            <h3 class="service-card__title">Yohannis Tamiru Yadeta</h3>
-            <p class="editorial-split__body" style="margin-top: 16px;" data-i18n="leadership.bio">Yohannis Tamiru Yadeta leads Bright Dream Consultancy as Managing Director and HR Consultant, overseeing client engagements across HR consulting, workforce solutions, corporate advisory, and business support in the UAE.</p>
-          </div>
+          <article class="leadership-card">
+            <div class="leadership-card__frame">
+              <div class="leadership-card__media">
+                <img
+                  class="leadership-card__img"
+                  src="assets/Yohannis Tamiru Yadeta.jpg"
+                  width="864"
+                  height="864"
+                  loading="lazy"
+                  alt="Yohannis Tamiru Yadeta, Managing Director and HR Consultant"
+                  data-i18n-attr="alt:leadership.portraitAlt">
+              </div>
+              <div class="leadership-card__body">
+                <p class="leadership-card__role" data-i18n="leadership.role">Managing Director / HR Consultant</p>
+                <h3 class="leadership-card__name">Yohannis Tamiru Yadeta</h3>
+                <p class="leadership-card__bio" data-i18n="leadership.bio">Yohannis Tamiru Yadeta leads Bright Dream Consultancy as Managing Director and HR Consultant, overseeing client engagements across HR consulting, workforce solutions, corporate advisory, and business support in the UAE.</p>
+              </div>
+              <div class="leadership-card__footer">
+                <a class="leadership-card__phone" href="tel:+971504529862">+971 50 452 9862</a>
+              </div>
+            </div>
+          </article>
+          <article class="leadership-card">
+            <div class="leadership-card__frame">
+              <div class="leadership-card__media">
+                <img
+                  class="leadership-card__img"
+                  src="assets/noah-fechasa-kebede.webp"
+                  srcset="assets/noah-fechasa-kebede-480.webp 480w, assets/noah-fechasa-kebede.webp 864w"
+                  sizes="(max-width: 900px) 90vw, 320px"
+                  width="864"
+                  height="864"
+                  loading="lazy"
+                  alt="Portrait of Noah Fechasa Kebede, Manager"
+                  data-i18n-attr="alt:leadership.noah.portraitAlt">
+              </div>
+              <div class="leadership-card__body">
+                <p class="leadership-card__role" data-i18n="leadership.noah.role">Manager</p>
+                <h3 class="leadership-card__name">Noah Fechasa Kebede</h3>
+                <p class="leadership-card__bio" data-i18n="leadership.noah.bio">Noah Fechasa Kebede serves as Manager at Bright Dream Consultancy, supporting client coordination and the delivery of HR, workforce, corporate advisory, and business support engagements across the UAE.</p>
+              </div>
+              <div class="leadership-card__footer">
+                <a class="leadership-card__phone" href="tel:+971567627263">+971 56 762 7263</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 07: Client Focus -->
     <section class="band band--white" id="client-focus" aria-labelledby="focus-title">
       <div class="container">
         <span class="eyebrow" data-i18n="focus.eyebrow">06 / Client Focus</span>
@@ -267,18 +330,17 @@
           <article class="editorial-card">
             <span class="eyebrow" data-i18n="focus.1.tag">For Growing Businesses</span>
             <h3 class="pillar-card__title" data-i18n="focus.1.title">Build a Stronger People Foundation</h3>
-            <p class="pillar-card__desc" style="margin-top: 12px;" data-i18n="focus.1.desc">Plan hiring needs, organize employee onboarding, and establish practical HR processes that support sustainable team growth.</p>
+            <p class="pillar-card__desc editorial-card__lead" data-i18n="focus.1.desc">Plan hiring needs, organize employee onboarding, and establish practical HR processes that support sustainable team growth.</p>
           </article>
           <article class="editorial-card">
             <span class="eyebrow" data-i18n="focus.2.tag">For Business Operations</span>
             <h3 class="pillar-card__title" data-i18n="focus.2.title">Improve Coordination and Execution</h3>
-            <p class="pillar-card__desc" style="margin-top: 12px;" data-i18n="focus.2.desc">Bring clarity to administrative workflows, business documentation, and corporate requirements with practical, responsive support.</p>
+            <p class="pillar-card__desc editorial-card__lead" data-i18n="focus.2.desc">Bring clarity to administrative workflows, business documentation, and corporate requirements with practical, responsive support.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 08: FAQ -->
     <section class="band band--off-white" id="faq" aria-labelledby="faq-title">
       <div class="container">
         <span class="eyebrow" data-i18n="faq.eyebrow">07 / Frequently Asked Questions</span>
@@ -342,13 +404,12 @@
       </div>
     </section>
 
-    <!-- Section 09: Final Consultation CTA -->
     <section class="cta-band" aria-labelledby="cta-title">
       <div class="container cta-band__inner">
         <div>
           <span class="eyebrow eyebrow--light" data-i18n="cta.eyebrow">08 / Start a Conversation</span>
           <h2 id="cta-title" class="section-heading section-heading--light" data-i18n="cta.title">Let's Discuss Your Business Needs.</h2>
-          <p class="section-lead section-lead--light" style="margin-top: 16px;" data-i18n="cta.lead">Whether you are looking for HR support, workforce solutions or corporate advisory, we welcome the opportunity to understand your requirements and discuss how we can help.</p>
+          <p class="section-lead section-lead--light cta-band__lead" data-i18n="cta.lead">Whether you are looking for HR support, workforce solutions or corporate advisory, we welcome the opportunity to understand your requirements and discuss how we can help.</p>
         </div>
         <a class="btn-split" href="contact.html">
           <span class="btn-split__label" data-i18n="cta.button">Book a Consultation</span>
@@ -362,7 +423,6 @@
     </section>
   </main>
 
-  <!-- Section 10: Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -375,7 +435,7 @@
           <ul class="footer-links">
             <li><a href="index.html" data-i18n="nav.home">Home</a></li>
             <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
-            <li><a href="approach.html" data-i18n="nav.approach">Our Approach</a></li>
+            <li><a href="index.html#approach" data-i18n="nav.approach">Our Approach</a></li>
             <li><a href="insights.html" data-i18n="nav.insights">Insights</a></li>
             <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
           </ul>
@@ -387,6 +447,7 @@
             <li><a href="services/workforce-solutions.html" data-i18n="services.2.title">Workforce Solutions</a></li>
             <li><a href="services/corporate-advisory.html" data-i18n="services.3.title">Corporate Advisory</a></li>
             <li><a href="services/business-support.html" data-i18n="services.4.title">Business Support Services</a></li>
+            <li><a href="#services" data-i18n="services.5.title">Immigration Consultants</a></li>
           </ul>
         </div>
         <div>
@@ -394,6 +455,8 @@
           <ul class="footer-links">
             <li>Yohannis Tamiru Yadeta</li>
             <li><a href="tel:+971504529862">+971 50 452 9862</a></li>
+            <li>Noah Fechasa Kebede</li>
+            <li><a href="tel:+971567627263">+971 56 762 7263</a></li>
             <li><a href="mailto:Joonadhugaa@gmail.com">Joonadhugaa@gmail.com</a></li>
             <li data-i18n="footer.addressSimple">Sharjah, UAE</li>
           </ul>
